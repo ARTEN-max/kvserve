@@ -1,0 +1,195 @@
+{
+  "hf_single": {
+    "prompt": "The capital of France is",
+    "max_new_tokens": 32,
+    "generated_tokens": 32,
+    "wall_s": 0.6951077070000338,
+    "throughput_tok_s": 46.036031075107104,
+    "text": "The capital of France is Paris. Paris is the largest city in France and the capital of the French department of the Espace de Paris.\n\nThe Eiffel Tower, also known"
+  },
+  "kvserve_single": {
+    "prompt": "The capital of France is",
+    "generated_tokens": 32,
+    "wall_s": 0.6239713620000202,
+    "throughput_tok_s": 51.284404940364816,
+    "rss_before": 2557743104,
+    "rss_after": 2557743104,
+    "text": " Paris. Paris is the largest city in France and the capital of the French department of the Espace de Paris.\n\nThe Eiffel Tower, also known"
+  },
+  "continuous_batching": [
+    {
+      "concurrency": 1,
+      "requests": 1,
+      "generated_tokens": 16,
+      "wall_s": 0.422412857999916,
+      "throughput_tok_s": 37.87763487067711,
+      "ttft_p50_s": 0.04510127799994734,
+      "ttft_p95_s": 0.04510127799994734,
+      "ttft_p99_s": 0.04510127799994734,
+      "itl_p50_s": 0.024827963999996427,
+      "itl_p95_s": 0.02636771519994454,
+      "itl_p99_s": 0.02674710624000454,
+      "ttft_mean_s": 0.04510127799994734,
+      "itl_mean_s": 0.025015751333338207,
+      "per_request": [
+        {
+          "seq_id": 1,
+          "prompt_len": 5,
+          "generated": 16,
+          "ttft_s": 0.04510127799994734,
+          "status": "finished"
+        }
+      ]
+    },
+    {
+      "concurrency": 2,
+      "requests": 2,
+      "generated_tokens": 24,
+      "wall_s": 0.5067213209999863,
+      "throughput_tok_s": 47.36331195347639,
+      "ttft_p50_s": 0.06137579150004058,
+      "ttft_p95_s": 0.07978942925004731,
+      "ttft_p99_s": 0.0814261970500479,
+      "itl_p50_s": 0.02918849900004261,
+      "itl_p95_s": 0.05167770709992963,
+      "itl_p99_s": 0.06225038076997747,
+      "ttft_mean_s": 0.06137579150004058,
+      "itl_mean_s": 0.030292962227272048,
+      "per_request": [
+        {
+          "seq_id": 1,
+          "prompt_len": 5,
+          "generated": 8,
+          "ttft_s": 0.0409161940000331,
+          "status": "finished"
+        },
+        {
+          "seq_id": 2,
+          "prompt_len": 6,
+          "generated": 16,
+          "ttft_s": 0.08183538900004805,
+          "status": "finished"
+        }
+      ]
+    },
+    {
+      "concurrency": 4,
+      "requests": 4,
+      "generated_tokens": 60,
+      "wall_s": 1.062407234000034,
+      "throughput_tok_s": 56.475519066352746,
+      "ttft_p50_s": 0.1055515525000601,
+      "ttft_p95_s": 0.18152928464995738,
+      "ttft_p99_s": 0.18913504412994142,
+      "itl_p50_s": 0.040555123999979514,
+      "itl_p95_s": 0.10580960150002738,
+      "itl_p99_s": 0.18905470939993738,
+      "ttft_mean_s": 0.11114900950002493,
+      "itl_mean_s": 0.048938597089285656,
+      "per_request": [
+        {
+          "seq_id": 1,
+          "prompt_len": 5,
+          "generated": 8,
+          "ttft_s": 0.042456449000042085,
+          "status": "finished"
+        },
+        {
+          "seq_id": 2,
+          "prompt_len": 6,
+          "generated": 16,
+          "ttft_s": 0.08344795000004979,
+          "status": "finished"
+        },
+        {
+          "seq_id": 3,
+          "prompt_len": 8,
+          "generated": 24,
+          "ttft_s": 0.1276551550000704,
+          "status": "finished"
+        },
+        {
+          "seq_id": 4,
+          "prompt_len": 10,
+          "generated": 12,
+          "ttft_s": 0.19103648399993745,
+          "status": "finished"
+        }
+      ]
+    },
+    {
+      "concurrency": 8,
+      "requests": 8,
+      "generated_tokens": 120,
+      "wall_s": 1.3853614470000366,
+      "throughput_tok_s": 86.61999383616227,
+      "ttft_p50_s": 0.1954589415000214,
+      "ttft_p95_s": 0.3212453038499916,
+      "ttft_p99_s": 0.3322931431699544,
+      "itl_p50_s": 0.05262723749996212,
+      "itl_p95_s": 0.13827551179998593,
+      "itl_p99_s": 0.3101746298999501,
+      "ttft_mean_s": 0.1927102203750195,
+      "itl_mean_s": 0.0611938698303557,
+      "per_request": [
+        {
+          "seq_id": 1,
+          "prompt_len": 5,
+          "generated": 8,
+          "ttft_s": 0.045403096999962145,
+          "status": "finished"
+        },
+        {
+          "seq_id": 2,
+          "prompt_len": 6,
+          "generated": 16,
+          "ttft_s": 0.08847636900009093,
+          "status": "finished"
+        },
+        {
+          "seq_id": 3,
+          "prompt_len": 8,
+          "generated": 24,
+          "ttft_s": 0.13033333199996378,
+          "status": "finished"
+        },
+        {
+          "seq_id": 4,
+          "prompt_len": 10,
+          "generated": 12,
+          "ttft_s": 0.1738826360000303,
+          "status": "finished"
+        },
+        {
+          "seq_id": 5,
+          "prompt_len": 10,
+          "generated": 8,
+          "ttft_s": 0.21703524700001253,
+          "status": "finished"
+        },
+        {
+          "seq_id": 6,
+          "prompt_len": 7,
+          "generated": 16,
+          "ttft_s": 0.2558974450000733,
+          "status": "finished"
+        },
+        {
+          "seq_id": 7,
+          "prompt_len": 8,
+          "generated": 24,
+          "ttft_s": 0.29559853400007796,
+          "status": "finished"
+        },
+        {
+          "seq_id": 8,
+          "prompt_len": 7,
+          "generated": 12,
+          "ttft_s": 0.3350551029999451,
+          "status": "finished"
+        }
+      ]
+    }
+  ],
+  "peak_rss_bytes": 3480928256
+}

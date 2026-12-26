@@ -1,0 +1,7 @@
+step,name,throughput_tok_s,wall_s,notes
+1,1. HF eager baseline,47.03518115727061,0.34017090199995437,"HuggingFace generate, eager attention, FP32, KV cache on"
+2,2. kvserve uncached recompute,33.947912982985564,0.47131026900001416,"Full prefix recompute every decode step, no KV cache"
+3,3. kvserve paged KV cache,51.17589492527624,0.3126471949999541,"Paged block manager + custom forward, single sequence"
+4,4. continuous batching (c=4),61.67056856182525,0.9729114130000198,"Iteration-level scheduler, 4 concurrent requests"
+5,5. INT8 weight quantization,15.002829988509017,1.066465461000007,"Per-channel INT8 weights, dequant + FP32 matmul"
+6,6. INT8 + C++ GEMM kernels,62.58913646538859,0.2556354170000077,"Same INT8 weights, C++ AVX2/OpenMP GEMM instead of dequant+matmul"

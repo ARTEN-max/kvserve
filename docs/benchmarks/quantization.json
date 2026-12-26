@@ -1,0 +1,74 @@
+{
+  "dataset": {
+    "dataset": "Salesforce/wikitext",
+    "config": "wikitext-2-raw-v1",
+    "split": "test",
+    "slice": "first 256 tokens of concatenated non-empty test rows",
+    "num_tokens": 256,
+    "preview": " = Robert Boulter = \n\n Robert Boulter is an English film , television and theatre actor . He had a guest @-@ starring role on the television series The Bill in 20"
+  },
+  "rows": [
+    {
+      "mode": "fp32",
+      "perplexity": 24.99242748463885,
+      "logit_max_abs_vs_hf": 0.0,
+      "logit_mean_abs_vs_hf": 0.0,
+      "logit_cosine_vs_hf": 0.9999999403953552,
+      "weight_bytes": {
+        "embedding_bytes": 113246208,
+        "norm_bytes": 140544,
+        "linear_bytes": 424673280,
+        "total_bytes": 538060032
+      }
+    },
+    {
+      "mode": "int8",
+      "perplexity": 25.164919519118413,
+      "logit_max_abs_vs_hf": 1.0290417671203613,
+      "logit_mean_abs_vs_hf": 0.21603670716285706,
+      "logit_cosine_vs_hf": 0.9994375705718994,
+      "weight_bytes": {
+        "embedding_bytes": 113246208,
+        "norm_bytes": 140544,
+        "linear_bytes": 106790400,
+        "total_bytes": 220177152
+      },
+      "layer0_q_proj_reconstruction": {
+        "max_abs": 0.020665444433689117,
+        "mean_abs": 0.002241367008537054,
+        "rmse": 0.0028472673147916794,
+        "cosine": 0.9999493360519409
+      }
+    },
+    {
+      "mode": "int4",
+      "perplexity": 28.997774761174966,
+      "logit_max_abs_vs_hf": 11.064738273620605,
+      "logit_mean_abs_vs_hf": 1.9468828439712524,
+      "logit_cosine_vs_hf": 0.9485706686973572,
+      "weight_bytes": {
+        "embedding_bytes": 113246208,
+        "norm_bytes": 140544,
+        "linear_bytes": 66355200,
+        "total_bytes": 179741952
+      },
+      "layer0_q_proj_reconstruction": {
+        "max_abs": 0.3515625,
+        "mean_abs": 0.02444133721292019,
+        "rmse": 0.0320776104927063,
+        "cosine": 0.9936360120773315
+      }
+    }
+  ],
+  "cpp_vs_torch_int8_linear": {
+    "torch_dequant_matmul_s": 0.00019457891999991262,
+    "cpp_gemm_int8_s": 5.9933180000371064e-05,
+    "max_abs_diff": 1.239776611328125e-05,
+    "mean_abs_diff": 1.6475562460982474e-06
+  },
+  "fp32_perplexity": {
+    "nll_sum": 820.736083984375,
+    "tokens": 255,
+    "perplexity": 24.99242748463885
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "timestamp_utc": "2026-12-24T03:16:02.742143+00:00",
+  "hostname": "cursor",
+  "os": "Linux-6.12.120+-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "cpu_model": "Intel(R) Xeon(R) Processor",
+  "cpu_count_logical": 4,
+  "cpu_count_physical": 4,
+  "avx2": true,
+  "avx512f": true,
+  "ram_total_bytes": 16780632064,
+  "ram_available_bytes": 8557608960,
+  "torch": "2.16.0+cpu",
+  "torch_threads": 4,
+  "cuda_available": false,
+  "device_benchmarked": "cpu",
+  "omp_num_threads": "4"
+}

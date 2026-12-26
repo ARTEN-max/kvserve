@@ -1,0 +1,44 @@
+{
+  "lengths": [
+    7,
+    16,
+    31,
+    64,
+    3,
+    48,
+    12,
+    80
+  ],
+  "block_size": 16,
+  "max_seq_len_static": 128,
+  "closed_form": {
+    "used_slots": 261.0,
+    "paged_slots": 288.0,
+    "static_slots": 1024.0,
+    "paged_utilization": 0.90625,
+    "static_utilization": 0.2548828125,
+    "paged_internal_fragmentation": 0.09375,
+    "static_waste_fraction": 0.7451171875,
+    "slot_savings_vs_static": 0.71875
+  },
+  "paged": {
+    "used_slots": 261,
+    "allocated_slots": 288,
+    "utilization": 0.90625,
+    "internal_fragmentation": 0.09375,
+    "bytes_allocated": 13271040,
+    "tensor_bytes": 188743680
+  },
+  "static": {
+    "used_slots": 261,
+    "allocated_slots": 1024,
+    "utilization": 0.2548828125,
+    "waste_fraction": 0.7451171875,
+    "bytes_allocated": 47185920,
+    "tensor_bytes": 47185920
+  },
+  "rss_before": 3480928256,
+  "rss_after_paged": 3669676032,
+  "rss_after_static": 3669676032,
+  "bytes_per_slot": 46080
+}

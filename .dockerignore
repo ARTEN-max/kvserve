@@ -1,0 +1,8 @@
+.venv
+.git
+build
+**/__pycache__
+**/*.pyc
+.pytest_cache
+docs/benchmarks/*.png
+docs/benchmarks/*.svg
